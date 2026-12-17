@@ -1,8 +1,8 @@
 import { Injectable, Logger } from '@nestjs/common';
 import * as nodemailer from 'nodemailer';
-import { PrismaService } from '../../common/prisma/prisma.service';
-import { env } from '../../config';
-import { I18nService } from '../i18n/i18n.service';
+import { PrismaService } from '../../common/prisma/prisma.service.js';
+import { env } from '../../config.js';
+import { I18nService } from '../i18n/i18n.service.js';
 
 @Injectable()
 export class MailService {

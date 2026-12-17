@@ -1,6 +1,6 @@
 import { Injectable } from '@nestjs/common';
-import { PrismaService } from '../../common/prisma/prisma.service';
-import { env, Locale, normalizeLocale } from '../../config';
+import { PrismaService } from '../../common/prisma/prisma.service.js';
+import { env, Locale, normalizeLocale } from '../../config.js';
 
 export interface RecaptchaConfig {
   siteKey: string;

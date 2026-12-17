@@ -1,12 +1,12 @@
 import { Injectable } from '@nestjs/common';
-import { PrismaService } from '../prisma/prisma.service';
-import { AuditService } from '../audit/audit.service';
-import { EventsService } from '../events/events.service';
-import { StatusRulesService } from '../status/status-rules.service';
-import { tenantContext } from '../tenant/tenant-context';
-import { ModuleDef } from './types';
-import { badRequest, notFound, toDate } from '../http/helpers';
-import { mapCsvRow, parseCsv, toCsv } from '../csv/csv.util';
+import { PrismaService } from '../prisma/prisma.service.js';
+import { AuditService } from '../audit/audit.service.js';
+import { EventsService } from '../events/events.service.js';
+import { StatusRulesService } from '../status/status-rules.service.js';
+import { tenantContext } from '../tenant/tenant-context.js';
+import { ModuleDef } from './types.js';
+import { badRequest, notFound, toDate } from '../http/helpers.js';
+import { mapCsvRow, parseCsv, toCsv } from '../csv/csv.util.js';
 
 export interface ListQuery {
   q?: string;

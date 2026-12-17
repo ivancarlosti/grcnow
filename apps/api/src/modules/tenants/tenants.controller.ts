@@ -1,8 +1,8 @@
 import { Body, Controller, Delete, Get, Param, Patch, Post, Req } from '@nestjs/common';
 import { z } from 'zod';
-import { TenantsService } from './tenants.service';
-import { RequirePermissions, SuperAdminOnly } from '../../common/auth/auth.decorators';
-import { parseInput } from '../../common/http/helpers';
+import { TenantsService } from './tenants.service.js';
+import { RequirePermissions, SuperAdminOnly } from '../../common/auth/auth.decorators.js';
+import { parseInput } from '../../common/http/helpers.js';
 
 const createSchema = z.object({
   name: z.string().min(2).max(120),

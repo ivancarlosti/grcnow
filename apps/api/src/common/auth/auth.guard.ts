@@ -2,9 +2,9 @@ import { CanActivate, ExecutionContext, Injectable, UnauthorizedException } from
 import { Reflector } from '@nestjs/core';
 import { JwtService } from '@nestjs/jwt';
 import { createHash } from 'node:crypto';
-import { PrismaService } from '../prisma/prisma.service';
-import { env } from '../../config';
-import { AuthUser, extractToken, IS_PUBLIC_KEY } from './auth.decorators';
+import { PrismaService } from '../prisma/prisma.service.js';
+import { env } from '../../config.js';
+import { AuthUser, extractToken, IS_PUBLIC_KEY } from './auth.decorators.js';
 
 const sha256 = (value: string) => createHash('sha256').update(value).digest('hex');
 

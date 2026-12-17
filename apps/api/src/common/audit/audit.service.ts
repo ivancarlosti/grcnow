@@ -1,7 +1,7 @@
-import { safeSetProperty } from '../utils/objects';
+import { safeSetProperty } from '../utils/objects.js';
 import { Injectable, Logger } from '@nestjs/common';
-import { PrismaService } from '../prisma/prisma.service';
-import { tenantContext } from '../tenant/tenant-context';
+import { PrismaService } from '../prisma/prisma.service.js';
+import { tenantContext } from '../tenant/tenant-context.js';
 
 export interface AuditEntry {
   action: string;

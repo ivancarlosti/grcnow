@@ -1,10 +1,10 @@
 import { Injectable, Logger } from '@nestjs/common';
 import * as fs from 'node:fs';
 import * as path from 'node:path';
-import { PrismaService } from '../../common/prisma/prisma.service';
-import { deepMerge, flatten, setDeep, AnyObject } from '../../common/utils/objects';
-import { env, FALLBACK_LOCALE, Locale, LOCALES, normalizeLocale } from '../../config';
-import { SettingsService } from '../settings/settings.service';
+import { PrismaService } from '../../common/prisma/prisma.service.js';
+import { deepMerge, flatten, setDeep, AnyObject } from '../../common/utils/objects.js';
+import { env, FALLBACK_LOCALE, Locale, LOCALES, normalizeLocale } from '../../config.js';
+import { SettingsService } from '../settings/settings.service.js';
 
 export interface TranslationRow {
   namespace: string;

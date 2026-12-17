@@ -1,12 +1,12 @@
 import { Injectable, Logger, OnModuleInit } from '@nestjs/common';
-import { EventsService, GrcEvent } from '../../common/events/events.service';
-import { PrismaService } from '../../common/prisma/prisma.service';
-import { AuditService } from '../../common/audit/audit.service';
-import { NotificationsService } from './notifications.service';
-import { WebhooksService } from './webhooks.service';
-import { AutomationService } from './automation.service';
-import { MailService } from './mail.service';
-import { QueuesService } from './queues.service';
+import { EventsService, GrcEvent } from '../../common/events/events.service.js';
+import { PrismaService } from '../../common/prisma/prisma.service.js';
+import { AuditService } from '../../common/audit/audit.service.js';
+import { NotificationsService } from './notifications.service.js';
+import { WebhooksService } from './webhooks.service.js';
+import { AutomationService } from './automation.service.js';
+import { MailService } from './mail.service.js';
+import { QueuesService } from './queues.service.js';
 
 /**
  * Fan-out of domain events: automation rules, webhooks, in-app notifications

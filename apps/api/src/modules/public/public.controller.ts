@@ -1,10 +1,10 @@
 import { BadRequestException, Body, Controller, Get, Param, Post, Req } from '@nestjs/common';
-import { randomToken } from '../../common/auth/password';
-import { PrismaService } from '../../common/prisma/prisma.service';
-import { Public } from '../../common/auth/auth.decorators';
-import { SettingsService } from '../settings/settings.service';
-import { badRequest, notFound } from '../../common/http/helpers';
-import { isRtl, LOCALES, normalizeLocale } from '../../config';
+import { randomToken } from '../../common/auth/password.js';
+import { PrismaService } from '../../common/prisma/prisma.service.js';
+import { Public } from '../../common/auth/auth.decorators.js';
+import { SettingsService } from '../settings/settings.service.js';
+import { badRequest, notFound } from '../../common/http/helpers.js';
+import { isRtl, LOCALES, normalizeLocale } from '../../config.js';
 
 @Controller('api/public')
 export class PublicController {

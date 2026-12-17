@@ -5,7 +5,7 @@
   "description": "Multi-tenant GRC platform (Eramba-equivalent) — NestJS + Next.js + PostgreSQL",
   "packageManager": "pnpm@10.34.9",
   "engines": {
-    "node": ">=20"
+    "node": ">=26.15.0"
   },
   "scripts": {
     "dev": "pnpm -r --parallel dev",
@@ -22,14 +22,15 @@
     "screenshots": "node tools/screenshots.mjs"
   },
   "devDependencies": {
-    "playwright": "1.64.1"
+    "playwright": "1.66.0"
   },
   "pnpm": {
     "overrides": {
-      "deepmerge-ts": "^8.0.0",
-      "effect": "^3.22.1",
-      "multer": "^2.5.0",
-      "postcss": "^8.5.32"
+      "deepmerge-ts": "8.0.2",
+      "effect": "3.22.6",
+      "multer": "2.5.0",
+      "postcss": "8.5.35",
+      "semver": "7.8.6"
     }
   }
 }

@@ -1,14 +1,14 @@
 import { ForbiddenException, Injectable, UnauthorizedException } from '@nestjs/common';
 import { JwtService } from '@nestjs/jwt';
 import { createHash } from 'node:crypto';
-import { PrismaService } from '../../common/prisma/prisma.service';
-import { AuditService } from '../../common/audit/audit.service';
-import { env } from '../../config';
-import { hashPassword, randomToken, safeEqual, verifyPassword } from '../../common/auth/password';
-import { badRequest } from '../../common/http/helpers';
-import { COOKIE_NAME, REFRESH_COOKIE_NAME, AuthUser } from '../../common/auth/auth.decorators';
-import { SettingsService } from '../settings/settings.service';
-import { buildLogoutUrl } from './oidc.util';
+import { PrismaService } from '../../common/prisma/prisma.service.js';
+import { AuditService } from '../../common/audit/audit.service.js';
+import { env } from '../../config.js';
+import { hashPassword, randomToken, safeEqual, verifyPassword } from '../../common/auth/password.js';
+import { badRequest } from '../../common/http/helpers.js';
+import { COOKIE_NAME, REFRESH_COOKIE_NAME, AuthUser } from '../../common/auth/auth.decorators.js';
+import { SettingsService } from '../settings/settings.service.js';
+import { buildLogoutUrl } from './oidc.util.js';
 
 const sha256 = (value: string) => createHash('sha256').update(value).digest('hex');
 

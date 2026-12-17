@@ -1,11 +1,13 @@
 /* eslint-disable no-console */
 import 'dotenv/config';
-import { PrismaClient } from '@prisma/client';
-import { hashPassword } from '../src/common/auth/password';
-import { DEFAULT_ROLES } from '../src/common/constants/permissions';
-import { COMPLIANCE_PACKAGES } from './data/compliance';
+import { PrismaPg } from '@prisma/adapter-pg';
+import { PrismaClient } from '../src/generated/prisma/client.js';
+import { hashPassword } from '../src/common/auth/password.js';
+import { DEFAULT_ROLES } from '../src/common/constants/permissions.js';
+import { COMPLIANCE_PACKAGES } from './data/compliance.js';
 
-const prisma = new PrismaClient();
+const adapter = new PrismaPg({ connectionString: process.env.DATABASE_URL ?? '' });
+const prisma = new PrismaClient({ adapter });
 
 const env = {
   accountLogin: (process.env.ACCOUNT_LOGIN || 'admin@example.com').toLowerCase(),

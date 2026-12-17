@@ -1,12 +1,12 @@
 import { Body, Controller, Delete, Get, Param, Patch, Post } from '@nestjs/common';
 import { z } from 'zod';
-import { PrismaService } from '../../common/prisma/prisma.service';
-import { RequirePermissions } from '../../common/auth/auth.decorators';
-import { parseInput } from '../../common/http/helpers';
-import { PERMISSION_MODULES } from '../../common/constants/permissions';
-import { tenantContext } from '../../common/tenant/tenant-context';
-import { badRequest, forbidden, notFound } from '../../common/http/helpers';
-import { AuditService } from '../../common/audit/audit.service';
+import { PrismaService } from '../../common/prisma/prisma.service.js';
+import { RequirePermissions } from '../../common/auth/auth.decorators.js';
+import { parseInput } from '../../common/http/helpers.js';
+import { PERMISSION_MODULES } from '../../common/constants/permissions.js';
+import { tenantContext } from '../../common/tenant/tenant-context.js';
+import { badRequest, forbidden, notFound } from '../../common/http/helpers.js';
+import { AuditService } from '../../common/audit/audit.service.js';
 
 const roleSchema = z.object({
   key: z.string().min(2).max(60).regex(/^[a-z0-9_]+$/),

@@ -1,6 +1,6 @@
 import { Body, Controller, Get, Injectable, Post } from '@nestjs/common';
-import { PrismaService } from '../../common/prisma/prisma.service';
-import { DashboardService } from '../dashboard/dashboard.service';
+import { PrismaService } from '../../common/prisma/prisma.service.js';
+import { DashboardService } from '../dashboard/dashboard.service.js';
 
 @Injectable()
 export class MCPService {

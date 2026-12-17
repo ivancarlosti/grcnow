@@ -1,5 +1,5 @@
 import { parse } from 'csv-parse/sync';
-import { safeSetProperty } from '../utils/objects';
+import { safeSetProperty } from '../utils/objects.js';
 
 export interface CsvColumn {
   key: string;

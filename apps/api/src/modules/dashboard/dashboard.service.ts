@@ -1,6 +1,6 @@
 import { Injectable } from '@nestjs/common';
-import { PrismaService } from '../../common/prisma/prisma.service';
-import { tenantContext } from '../../common/tenant/tenant-context';
+import { PrismaService } from '../../common/prisma/prisma.service.js';
+import { tenantContext } from '../../common/tenant/tenant-context.js';
 
 @Injectable()
 export class DashboardService {

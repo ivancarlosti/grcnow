@@ -1,7 +1,7 @@
 import { Module } from '@nestjs/common';
-import { createCrudController } from '../../common/crud/crud.controller';
-import { ALL_MODULES } from './defs';
-import { PolicyExtrasController, RiskMatrixController } from './extras.controller';
+import { createCrudController } from '../../common/crud/crud.controller.js';
+import { ALL_MODULES } from './defs/index.js';
+import { PolicyExtrasController, RiskMatrixController } from './extras.controller.js';
 
 /**
  * Registers one REST controller per module definition. This single module gives

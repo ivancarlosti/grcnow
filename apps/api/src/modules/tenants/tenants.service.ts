@@ -1,10 +1,10 @@
 import { Injectable, Logger } from '@nestjs/common';
-import { PrismaService } from '../../common/prisma/prisma.service';
-import { AuditService } from '../../common/audit/audit.service';
-import { badRequest, conflict, notFound } from '../../common/http/helpers';
-import { hashPassword } from '../../common/auth/password';
-import { DEFAULT_ROLES } from '../../common/constants/permissions';
-import { normalizeLocale } from '../../config';
+import { PrismaService } from '../../common/prisma/prisma.service.js';
+import { AuditService } from '../../common/audit/audit.service.js';
+import { badRequest, conflict, notFound } from '../../common/http/helpers.js';
+import { hashPassword } from '../../common/auth/password.js';
+import { DEFAULT_ROLES } from '../../common/constants/permissions.js';
+import { normalizeLocale } from '../../config.js';
 
 export interface CreateTenantDto {
   name: string;

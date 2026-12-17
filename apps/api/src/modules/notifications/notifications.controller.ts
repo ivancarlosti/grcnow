@@ -1,9 +1,9 @@
 import { Body, Controller, Delete, Get, Param, Post, Put, Query } from '@nestjs/common';
 import { z } from 'zod';
-import { NotificationsService } from './notifications.service';
-import { WebhooksService } from './webhooks.service';
-import { AuthUser, CurrentUser, RequirePermissions } from '../../common/auth/auth.decorators';
-import { parseInput } from '../../common/http/helpers';
+import { NotificationsService } from './notifications.service.js';
+import { WebhooksService } from './webhooks.service.js';
+import { AuthUser, CurrentUser, RequirePermissions } from '../../common/auth/auth.decorators.js';
+import { parseInput } from '../../common/http/helpers.js';
 
 const templateSchema = z.object({
   event: z.string().min(3).max(120),

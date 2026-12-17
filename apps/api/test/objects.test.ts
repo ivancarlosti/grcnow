@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { deepMerge, flatten, getDeep, omitEmpty, pick, setDeep } from '../src/common/utils/objects';
+import { deepMerge, flatten, getDeep, omitEmpty, pick, setDeep } from '../src/common/utils/objects.js';
 
 const pollutionPayload = () => JSON.parse('{"__proto__": {"polluted": "yes"}, "constructor": {"prototype": {"polluted": "yes"}}, "safe": 1}');
 

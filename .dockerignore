@@ -9,6 +9,7 @@ node_modules
 **/.next
 dist
 **/dist
+**/generated
 coverage
 .git
 .gitignore
@@ -18,7 +19,6 @@ storage
 .env.*
 !docker/.env.example
 README.md
-pnpm-lock.yaml
 
 **/.env
 **/.env.*

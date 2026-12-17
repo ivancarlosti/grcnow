@@ -1,7 +1,7 @@
 import { Module } from '@nestjs/common';
-import { AuthController } from './auth.controller';
-import { AuthService } from './auth.service';
-import { KeycloakService } from './keycloak.service';
+import { AuthController } from './auth.controller.js';
+import { AuthService } from './auth.service.js';
+import { KeycloakService } from './keycloak.service.js';
 
 @Module({
   controllers: [AuthController],

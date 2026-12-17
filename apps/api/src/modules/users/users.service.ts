@@ -1,10 +1,10 @@
 import { Injectable } from '@nestjs/common';
-import { PrismaService } from '../../common/prisma/prisma.service';
-import { AuditService } from '../../common/audit/audit.service';
-import { badRequest, conflict, forbidden, notFound } from '../../common/http/helpers';
-import { hashPassword, randomToken } from '../../common/auth/password';
-import { tenantContext } from '../../common/tenant/tenant-context';
-import { normalizeLocale } from '../../config';
+import { PrismaService } from '../../common/prisma/prisma.service.js';
+import { AuditService } from '../../common/audit/audit.service.js';
+import { badRequest, conflict, forbidden, notFound } from '../../common/http/helpers.js';
+import { hashPassword, randomToken } from '../../common/auth/password.js';
+import { tenantContext } from '../../common/tenant/tenant-context.js';
+import { normalizeLocale } from '../../config.js';
 
 export interface UserDto {
   email?: string;

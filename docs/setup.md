@@ -6,11 +6,16 @@
 | --- | --- | --- |
 | grc-web | Dockerfile target `web` | 3000 |
 | grc-api | Dockerfile target `api` | 3001 |
-| grc-db | postgres:16-alpine | 5433 (host) |
-| grc-redis | redis:7-alpine | internal |
-| grc-minio (profile `s3`) | minio/minio | 9000/9001 |
+| grc-db | postgres:18.7-alpine | 5433 (host) |
+| grc-redis | redis:8.12-alpine | internal |
+| grc-minio (profile `s3`) | minio/minio:RELEASE.2025-10-15T17-29-55Z | 9000/9001 |
 
 `docker compose --profile s3 up` also starts MinIO; set `STORAGE_DRIVER=s3` and the `S3_*` values.
+
+## Requirements
+
+- Node.js 26.15+
+- pnpm 10.34.9
 
 ## Environment
 

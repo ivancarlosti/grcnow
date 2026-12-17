@@ -1,6 +1,6 @@
 import { CallHandler, ExecutionContext, Injectable, NestInterceptor } from '@nestjs/common';
 import { Observable, tap } from 'rxjs';
-import { AuditService } from './audit.service';
+import { AuditService } from './audit.service.js';
 
 const MODULE_ALIASES: Record<string, string> = {
   'business-units': 'businessUnits',

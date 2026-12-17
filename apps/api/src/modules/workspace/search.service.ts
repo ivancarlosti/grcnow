@@ -1,6 +1,6 @@
 import { Injectable } from '@nestjs/common';
-import { PrismaService } from '../../common/prisma/prisma.service';
-import { ALL_MODULES } from '../records/defs';
+import { PrismaService } from '../../common/prisma/prisma.service.js';
+import { ALL_MODULES } from '../records/defs/index.js';
 
 const TITLE_FIELDS = ['title', 'name', 'subject', 'code'];
 const SUBTITLE_FIELDS = ['description', 'summary', 'code', 'email'];

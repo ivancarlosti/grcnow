@@ -1,8 +1,8 @@
 import { Injectable, Logger } from '@nestjs/common';
 import { createHmac } from 'node:crypto';
-import { PrismaService } from '../../common/prisma/prisma.service';
-import { GrcEvent } from '../../common/events/events.service';
-import { QueuesService } from './queues.service';
+import { PrismaService } from '../../common/prisma/prisma.service.js';
+import { GrcEvent } from '../../common/events/events.service.js';
+import { QueuesService } from './queues.service.js';
 
 @Injectable()
 export class WebhooksService {

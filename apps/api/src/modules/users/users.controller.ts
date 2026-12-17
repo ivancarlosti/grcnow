@@ -1,8 +1,8 @@
 import { Body, Controller, Delete, Get, Param, Patch, Post, Query } from '@nestjs/common';
 import { z } from 'zod';
-import { UsersService } from './users.service';
-import { AuthUser, CurrentUser, RequirePermissions } from '../../common/auth/auth.decorators';
-import { parseInput } from '../../common/http/helpers';
+import { UsersService } from './users.service.js';
+import { AuthUser, CurrentUser, RequirePermissions } from '../../common/auth/auth.decorators.js';
+import { parseInput } from '../../common/http/helpers.js';
 
 const roleKeys = z.array(z.string().max(60)).max(20);
 

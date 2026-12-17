@@ -1,9 +1,9 @@
 import { Body, Controller, Get, Param, Post, Put } from '@nestjs/common';
-import { PrismaService } from '../../common/prisma/prisma.service';
-import { AuditService } from '../../common/audit/audit.service';
-import { AuthUser, CurrentUser, RequirePermissions } from '../../common/auth/auth.decorators';
-import { notFound, badRequest } from '../../common/http/helpers';
-import { tenantContext } from '../../common/tenant/tenant-context';
+import { PrismaService } from '../../common/prisma/prisma.service.js';
+import { AuditService } from '../../common/audit/audit.service.js';
+import { AuthUser, CurrentUser, RequirePermissions } from '../../common/auth/auth.decorators.js';
+import { notFound, badRequest } from '../../common/http/helpers.js';
+import { tenantContext } from '../../common/tenant/tenant-context.js';
 
 @Controller('api/policies')
 export class PolicyExtrasController {

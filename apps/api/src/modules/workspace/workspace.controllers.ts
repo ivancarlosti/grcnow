@@ -2,20 +2,20 @@ import { Body, Controller, Delete, Get, Param, Post, Put, Query } from '@nestjs/
 import { z } from 'zod';
 import { randomBytes } from 'node:crypto';
 import { createHash } from 'node:crypto';
-import { PrismaService } from '../../common/prisma/prisma.service';
-import { AuditService } from '../../common/audit/audit.service';
-import { SearchService } from './search.service';
-import { SettingsService } from '../settings/settings.service';
-import { TenantsService } from '../tenants/tenants.service';
+import { PrismaService } from '../../common/prisma/prisma.service.js';
+import { AuditService } from '../../common/audit/audit.service.js';
+import { SearchService } from './search.service.js';
+import { SettingsService } from '../settings/settings.service.js';
+import { TenantsService } from '../tenants/tenants.service.js';
 import {
   AuthUser,
   CurrentUser,
   RequirePermissions,
   SuperAdminOnly,
-} from '../../common/auth/auth.decorators';
-import { parseInput, badRequest, notFound } from '../../common/http/helpers';
-import { tenantContext } from '../../common/tenant/tenant-context';
-import { env, LOCALES, normalizeLocale, persistEnv } from '../../config';
+} from '../../common/auth/auth.decorators.js';
+import { parseInput, badRequest, notFound } from '../../common/http/helpers.js';
+import { tenantContext } from '../../common/tenant/tenant-context.js';
+import { env, LOCALES, normalizeLocale, persistEnv } from '../../config.js';
 
 const sha256 = (value: string) => createHash('sha256').update(value).digest('hex');
 

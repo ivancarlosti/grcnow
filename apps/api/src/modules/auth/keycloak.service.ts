@@ -1,9 +1,9 @@
 import { ForbiddenException, Injectable, Logger } from '@nestjs/common';
-import { PrismaService } from '../../common/prisma/prisma.service';
-import { AuditService } from '../../common/audit/audit.service';
-import { hashPassword, randomToken } from '../../common/auth/password';
-import { env } from '../../config';
-import { AuthService } from './auth.service';
+import { PrismaService } from '../../common/prisma/prisma.service.js';
+import { AuditService } from '../../common/audit/audit.service.js';
+import { hashPassword, randomToken } from '../../common/auth/password.js';
+import { env } from '../../config.js';
+import { AuthService } from './auth.service.js';
 import {
   buildAuthorizationUrl,
   buildLogoutUrl,
@@ -13,7 +13,7 @@ import {
   keycloakConfigured,
   OidcState,
   verifyIdToken,
-} from './oidc.util';
+} from './oidc.util.js';
 
 @Injectable()
 export class KeycloakService {

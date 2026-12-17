@@ -1,9 +1,9 @@
 import { Body, Controller, Delete, Get, Param, Patch, Post, Query, Res, Type } from '@nestjs/common';
 import type { Response } from 'express';
-import { CrudService } from './crud.service';
-import { ModuleDef } from './types';
-import { RequirePermissions } from '../auth/auth.decorators';
-import { parseInput } from '../http/helpers';
+import { CrudService } from './crud.service.js';
+import { ModuleDef } from './types.js';
+import { RequirePermissions } from '../auth/auth.decorators.js';
+import { parseInput } from '../http/helpers.js';
 import { z } from 'zod';
 
 const importSchema = z.object({ csv: z.string().min(1).max(5_000_000) });

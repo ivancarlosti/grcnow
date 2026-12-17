@@ -1,5 +1,5 @@
-import { ModuleDef } from '../../../common/crud/types';
-import { randomToken } from '../../../common/auth/password';
+import { ModuleDef } from '../../../common/crud/types.js';
+import { randomToken } from '../../../common/auth/password.js';
 
 export const extendedModules: ModuleDef[] = [
   {

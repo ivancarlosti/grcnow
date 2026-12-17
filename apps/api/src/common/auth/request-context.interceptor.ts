@@ -1,6 +1,6 @@
 import { CallHandler, ExecutionContext, Injectable, NestInterceptor } from '@nestjs/common';
 import { Observable } from 'rxjs';
-import { tenantContext } from '../tenant/tenant-context';
+import { tenantContext } from '../tenant/tenant-context.js';
 
 /** Opens the AsyncLocalStorage context that scopes every Prisma query. */
 @Injectable()

@@ -15,12 +15,12 @@ import {
 import { FileInterceptor } from '@nestjs/platform-express';
 import { memoryStorage } from 'multer';
 import type { Response } from 'express';
-import { PrismaService } from '../../common/prisma/prisma.service';
-import { StorageService } from '../storage/storage.service';
-import { AuthUser, CurrentUser, RequirePermissions } from '../../common/auth/auth.decorators';
-import { env } from '../../config';
-import { AuditService } from '../../common/audit/audit.service';
-import { tenantContext } from '../../common/tenant/tenant-context';
+import { PrismaService } from '../../common/prisma/prisma.service.js';
+import { StorageService } from '../storage/storage.service.js';
+import { AuthUser, CurrentUser, RequirePermissions } from '../../common/auth/auth.decorators.js';
+import { env } from '../../config.js';
+import { AuditService } from '../../common/audit/audit.service.js';
+import { tenantContext } from '../../common/tenant/tenant-context.js';
 
 @Controller('api/files')
 export class FilesController {

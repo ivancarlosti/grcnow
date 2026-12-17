@@ -1,11 +1,11 @@
 import { Module } from '@nestjs/common';
-import { NotificationsController, WebhooksController } from './notifications.controller';
-import { NotificationsService } from './notifications.service';
-import { WebhooksService } from './webhooks.service';
-import { AutomationService } from './automation.service';
-import { MailService } from './mail.service';
-import { QueuesService } from './queues.service';
-import { EventsListener } from './events.listener';
+import { NotificationsController, WebhooksController } from './notifications.controller.js';
+import { NotificationsService } from './notifications.service.js';
+import { WebhooksService } from './webhooks.service.js';
+import { AutomationService } from './automation.service.js';
+import { MailService } from './mail.service.js';
+import { QueuesService } from './queues.service.js';
+import { EventsListener } from './events.listener.js';
 
 @Module({
   controllers: [NotificationsController, WebhooksController],

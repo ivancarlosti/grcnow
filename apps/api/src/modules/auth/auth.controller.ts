@@ -11,11 +11,11 @@ import {
 } from '@nestjs/common';
 import type { Response } from 'express';
 import { z } from 'zod';
-import { AuthUser, CurrentUser, Public, SuperAdminOnly } from '../../common/auth/auth.decorators';
-import { AuthService } from './auth.service';
-import { KeycloakService } from './keycloak.service';
-import { env } from '../../config';
-import { parseInput } from '../../common/http/helpers';
+import { AuthUser, CurrentUser, Public, SuperAdminOnly } from '../../common/auth/auth.decorators.js';
+import { AuthService } from './auth.service.js';
+import { KeycloakService } from './keycloak.service.js';
+import { env } from '../../config.js';
+import { parseInput } from '../../common/http/helpers.js';
 
 const loginSchema = z.object({
   email: z.string().email().max(200),

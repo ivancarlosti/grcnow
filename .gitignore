@@ -36,5 +36,6 @@ coverage/
 # prisma
 apps/api/prisma/*.db
 apps/api/prisma/*.db-journal
+apps/api/src/generated/
 
 # NOTE: /docs, /plans, /docker and /.github must always remain tracked.

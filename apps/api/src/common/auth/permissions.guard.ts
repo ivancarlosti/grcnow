@@ -1,6 +1,6 @@
 import { CanActivate, ExecutionContext, ForbiddenException, Injectable } from '@nestjs/common';
 import { Reflector } from '@nestjs/core';
-import { hasPermission, PERMISSIONS_KEY, SUPER_ADMIN_KEY } from './auth.decorators';
+import { hasPermission, PERMISSIONS_KEY, SUPER_ADMIN_KEY } from './auth.decorators.js';
 
 @Injectable()
 export class PermissionsGuard implements CanActivate {

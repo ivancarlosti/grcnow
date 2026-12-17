@@ -1,6 +1,6 @@
 import { createHash, randomBytes } from 'node:crypto';
 import { createRemoteJWKSet, jwtVerify } from 'jose';
-import { env, keycloakUrls } from '../../config';
+import { env, keycloakUrls } from '../../config.js';
 
 export interface OidcState {
   state: string;

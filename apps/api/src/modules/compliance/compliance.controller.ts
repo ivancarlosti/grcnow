@@ -1,8 +1,8 @@
 import { Body, Controller, Delete, Get, Param, Post, Query } from '@nestjs/common';
 import { z } from 'zod';
-import { ComplianceService } from './compliance.service';
-import { RequirePermissions } from '../../common/auth/auth.decorators';
-import { parseInput } from '../../common/http/helpers';
+import { ComplianceService } from './compliance.service.js';
+import { RequirePermissions } from '../../common/auth/auth.decorators.js';
+import { parseInput } from '../../common/http/helpers.js';
 
 const mapSchema = z.object({
   requirementId: z.string().min(3),

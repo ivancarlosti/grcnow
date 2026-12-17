@@ -1,9 +1,9 @@
 import { Module } from '@nestjs/common';
-import { SearchController, CommentsController, SavedViewsController } from './workspace.controllers';
-import { SettingsController } from './settings.controller';
-import { AuditController, ApiTokensController } from './audit-tokens.controller';
-import { SearchService } from './search.service';
-import { TenantsModule } from '../tenants/tenants.module';
+import { SearchController, CommentsController, SavedViewsController } from './workspace.controllers.js';
+import { SettingsController } from './settings.controller.js';
+import { AuditController, ApiTokensController } from './audit-tokens.controller.js';
+import { SearchService } from './search.service.js';
+import { TenantsModule } from '../tenants/tenants.module.js';
 
 @Module({
   imports: [TenantsModule],

@@ -3,8 +3,8 @@ import { NestFactory } from '@nestjs/core';
 import { Logger } from '@nestjs/common';
 import cookieParser from 'cookie-parser';
 import { json, urlencoded } from 'express';
-import { AppModule } from './app.module';
-import { env } from './config';
+import { AppModule } from './app.module.js';
+import { env } from './config.js';
 
 async function bootstrap() {
   const app = await NestFactory.create(AppModule, { bufferLogs: false });

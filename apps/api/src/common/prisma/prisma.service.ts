@@ -1,6 +1,7 @@
 import { Injectable, OnModuleDestroy, OnModuleInit } from '@nestjs/common';
-import { PrismaClient } from '@prisma/client';
-import { tenantContext } from '../tenant/tenant-context';
+import { PrismaPg } from '@prisma/adapter-pg';
+import { PrismaClient } from '../../generated/prisma/client.js';
+import { tenantContext } from '../tenant/tenant-context.js';
 
 /**
  * Models that carry tenant_id and must always be filtered by the current tenant.
@@ -70,6 +71,7 @@ const UNIQUE_OPERATIONS = new Set(['findUnique', 'findUniqueOrThrow', 'update', 
 @Injectable()
 export class PrismaService implements OnModuleInit, OnModuleDestroy {
   readonly base = new PrismaClient({
+    adapter: new PrismaPg({ connectionString: process.env.DATABASE_URL ?? '' }),
     log: process.env.PRISMA_LOG === 'true' ? ['query', 'warn', 'error'] : ['warn', 'error'],
   });
 

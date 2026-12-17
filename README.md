@@ -1,7 +1,7 @@
 # GRC Platform
 
-Multi-tenant Governance, Risk & Compliance SaaS (Eramba-equivalent) built with **NestJS 11**,
-**Next.js 15**, **Prisma 6**, **PostgreSQL** and **BullMQ**, with 7 UI languages (RTL included),
+Multi-tenant Governance, Risk & Compliance SaaS (Eramba-equivalent) built with **NestJS 12**,
+**Next.js 16**, **Prisma 7**, **PostgreSQL** and **BullMQ**, with 7 UI languages (RTL included),
 pluggable authentication and pluggable file storage.
 
 ![Dashboard](docs/screenshots/02-dashboard.png)
@@ -54,16 +54,19 @@ Set `SEED_DEMO=false` to start with no demo companies.
 
 ## Local development
 
+Requires Node.js 26.15+ and pnpm 10.34.9.
+
 ```bash
 pnpm install
 pnpm locales                              # regenerate /locales
+pnpm --filter @grc/api db:generate        # Prisma 7 client into src/generated/prisma
 pnpm --filter @grc/api db:push
 pnpm --filter @grc/api db:seed
 pnpm --filter @grc/api dev                # http://localhost:3001
 pnpm --filter @grc/web dev                # http://localhost:3000
 ```
 
-> Run the API through `ts-node` or compiled `tsc` output, not esbuild-only runners:
+> Run the API through the compiled `tsc` output (`pnpm --filter @grc/api dev` compiles first), not esbuild-only runners:
 > NestJS relies on `emitDecoratorMetadata`.
 
 ## Authentication

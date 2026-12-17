@@ -1,7 +1,7 @@
 import { Injectable, Logger, OnModuleDestroy, OnModuleInit } from '@nestjs/common';
 import { Queue, Worker } from 'bullmq';
-import IORedis from 'ioredis';
-import { env } from '../../config';
+import { Redis } from 'ioredis';
+import { env } from '../../config.js';
 
 type Handler = (payload: any) => Promise<void>;
 
@@ -16,7 +16,7 @@ export class QueuesService implements OnModuleInit, OnModuleDestroy {
   private readonly handlers = new Map<string, Handler>();
   private queue?: Queue;
   private worker?: Worker;
-  private connection?: IORedis;
+  private connection?: Redis;
   private redisAvailable = false;
 
   register(name: string, handler: Handler) {
@@ -29,7 +29,7 @@ export class QueuesService implements OnModuleInit, OnModuleDestroy {
       return;
     }
     try {
-      this.connection = new IORedis(env.redisUrl, {
+      this.connection = new Redis(env.redisUrl, {
         maxRetriesPerRequest: null,
         lazyConnect: true,
         retryStrategy: (times) => (times > 3 ? null : 500),

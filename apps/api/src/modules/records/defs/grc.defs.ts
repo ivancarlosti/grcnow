@@ -1,4 +1,4 @@
-import { ModuleDef } from '../../../common/crud/types';
+import { ModuleDef } from '../../../common/crud/types.js';
 
 export const grcModules: ModuleDef[] = [
   {

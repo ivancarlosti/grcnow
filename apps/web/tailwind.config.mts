@@ -1,8 +1,9 @@
 import type { Config } from 'tailwindcss';
+import animate from 'tailwindcss-animate';
 
 const config: Config = {
   content: ['./src/**/*.{ts,tsx,mdx}'],
-  darkMode: ['class'],
+  darkMode: 'class',
   theme: {
     container: { center: true, padding: '1.5rem', screens: { '2xl': '1400px' } },
     extend: {
@@ -52,7 +53,7 @@ const config: Config = {
       animation: { 'fade-in': 'fade-in 0.2s ease-out', 'slide-in': 'slide-in 0.2s ease-out' },
     },
   },
-  plugins: [require('tailwindcss-animate')],
+  plugins: [animate],
 };
 
 export default config;

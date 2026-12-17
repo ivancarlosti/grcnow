@@ -1,11 +1,11 @@
 import { Body, Controller, Get, Put } from '@nestjs/common';
 import { z } from 'zod';
-import { SettingsService } from '../settings/settings.service';
-import { TenantsService } from '../tenants/tenants.service';
-import { AuthUser, CurrentUser, RequirePermissions, SuperAdminOnly } from '../../common/auth/auth.decorators';
-import { badRequest, parseInput } from '../../common/http/helpers';
-import { tenantContext } from '../../common/tenant/tenant-context';
-import { env, LOCALES, normalizeLocale, persistEnv } from '../../config';
+import { SettingsService } from '../settings/settings.service.js';
+import { TenantsService } from '../tenants/tenants.service.js';
+import { AuthUser, CurrentUser, RequirePermissions, SuperAdminOnly } from '../../common/auth/auth.decorators.js';
+import { badRequest, parseInput } from '../../common/http/helpers.js';
+import { tenantContext } from '../../common/tenant/tenant-context.js';
+import { env, LOCALES, normalizeLocale, persistEnv } from '../../config.js';
 
 const globalSettingsSchema = z.object({
   appName: z.string().min(1).max(120).optional(),

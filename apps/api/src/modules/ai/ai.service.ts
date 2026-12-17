@@ -1,8 +1,8 @@
 import { Body, Controller, Get, Injectable, Post } from '@nestjs/common';
-import { PrismaService } from '../../common/prisma/prisma.service';
-import { DashboardService } from '../dashboard/dashboard.service';
-import { AuthUser, CurrentUser } from '../../common/auth/auth.decorators';
-import { env } from '../../config';
+import { PrismaService } from '../../common/prisma/prisma.service.js';
+import { DashboardService } from '../dashboard/dashboard.service.js';
+import { AuthUser, CurrentUser } from '../../common/auth/auth.decorators.js';
+import { env } from '../../config.js';
 
 @Injectable()
 export class AIService {

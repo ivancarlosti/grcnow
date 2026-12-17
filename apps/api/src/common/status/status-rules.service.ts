@@ -1,6 +1,6 @@
 import { Injectable } from '@nestjs/common';
-import { PrismaService } from '../prisma/prisma.service';
-import { tenantContext } from '../tenant/tenant-context';
+import { PrismaService } from '../prisma/prisma.service.js';
+import { tenantContext } from '../tenant/tenant-context.js';
 
 export interface StatusRuleRow {
   id: string;

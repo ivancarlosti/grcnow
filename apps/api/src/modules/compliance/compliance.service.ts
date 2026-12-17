@@ -1,8 +1,8 @@
 import { Injectable } from '@nestjs/common';
-import { PrismaService } from '../../common/prisma/prisma.service';
-import { AuditService } from '../../common/audit/audit.service';
-import { tenantContext } from '../../common/tenant/tenant-context';
-import { badRequest, notFound } from '../../common/http/helpers';
+import { PrismaService } from '../../common/prisma/prisma.service.js';
+import { AuditService } from '../../common/audit/audit.service.js';
+import { tenantContext } from '../../common/tenant/tenant-context.js';
+import { badRequest, notFound } from '../../common/http/helpers.js';
 
 export interface PackageImport {
   name: string;

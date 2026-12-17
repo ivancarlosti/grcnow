@@ -1,7 +1,7 @@
 import { Controller, Get } from '@nestjs/common';
-import { PrismaService } from './common/prisma/prisma.service';
-import { Public } from './common/auth/auth.decorators';
-import { env } from './config';
+import { PrismaService } from './common/prisma/prisma.service.js';
+import { Public } from './common/auth/auth.decorators.js';
+import { env } from './config.js';
 
 @Controller('api/health')
 export class HealthController {

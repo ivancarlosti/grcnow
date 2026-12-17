@@ -1,7 +1,7 @@
 import { Injectable, Logger } from '@nestjs/common';
 import * as vm from 'node:vm';
-import { PrismaService } from '../../common/prisma/prisma.service';
-import { GrcEvent } from '../../common/events/events.service';
+import { PrismaService } from '../../common/prisma/prisma.service.js';
+import { GrcEvent } from '../../common/events/events.service.js';
 
 interface Intent {
   type: 'notify' | 'webhook' | 'task' | 'log';

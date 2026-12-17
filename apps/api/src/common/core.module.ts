@@ -1,9 +1,9 @@
 import { Global, Module } from '@nestjs/common';
-import { PrismaService } from './prisma/prisma.service';
-import { AuditService } from './audit/audit.service';
-import { EventsService } from './events/events.service';
-import { StatusRulesService } from './status/status-rules.service';
-import { CrudService } from './crud/crud.service';
+import { PrismaService } from './prisma/prisma.service.js';
+import { AuditService } from './audit/audit.service.js';
+import { EventsService } from './events/events.service.js';
+import { StatusRulesService } from './status/status-rules.service.js';
+import { CrudService } from './crud/crud.service.js';
 
 /**
  * Shared infrastructure providers. Kept global so feature modules can inject

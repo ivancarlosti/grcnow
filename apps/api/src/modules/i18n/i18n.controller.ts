@@ -1,10 +1,10 @@
 import { Body, Controller, Delete, Get, Put, Query, Req } from '@nestjs/common';
 import { z } from 'zod';
-import { I18nService } from './i18n.service';
-import { Public, RequirePermissions, SuperAdminOnly } from '../../common/auth/auth.decorators';
-import { isRtl, LOCALES, normalizeLocale } from '../../config';
-import { SettingsService } from '../settings/settings.service';
-import { parseInput } from '../../common/http/helpers';
+import { I18nService } from './i18n.service.js';
+import { Public, RequirePermissions, SuperAdminOnly } from '../../common/auth/auth.decorators.js';
+import { isRtl, LOCALES, normalizeLocale } from '../../config.js';
+import { SettingsService } from '../settings/settings.service.js';
+import { parseInput } from '../../common/http/helpers.js';
 
 const UNSAFE_KEY_SEGMENTS = new Set(['__proto__', 'prototype', 'constructor']);
 

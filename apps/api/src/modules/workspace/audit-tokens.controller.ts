@@ -1,10 +1,10 @@
 import { Body, Controller, Delete, Get, Param, Post, Query } from '@nestjs/common';
 import { createHash, randomBytes } from 'node:crypto';
-import { AuditService } from '../../common/audit/audit.service';
-import { PrismaService } from '../../common/prisma/prisma.service';
-import { AuthUser, CurrentUser, RequirePermissions } from '../../common/auth/auth.decorators';
-import { badRequest, notFound } from '../../common/http/helpers';
-import { tenantContext } from '../../common/tenant/tenant-context';
+import { AuditService } from '../../common/audit/audit.service.js';
+import { PrismaService } from '../../common/prisma/prisma.service.js';
+import { AuthUser, CurrentUser, RequirePermissions } from '../../common/auth/auth.decorators.js';
+import { badRequest, notFound } from '../../common/http/helpers.js';
+import { tenantContext } from '../../common/tenant/tenant-context.js';
 
 const sha256 = (value: string) => createHash('sha256').update(value).digest('hex');
 

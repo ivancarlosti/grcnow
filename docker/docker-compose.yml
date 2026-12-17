@@ -2,7 +2,7 @@ name: grcnow
 
 services:
   grc-db:
-    image: postgres:16-alpine
+    image: postgres:18.7-alpine
     restart: unless-stopped
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-grc}
@@ -19,7 +19,7 @@ services:
       retries: 20
 
   grc-redis:
-    image: redis:7-alpine
+    image: redis:8.12-alpine
     restart: unless-stopped
     command: ["redis-server", "--appendonly", "yes"]
     volumes:
@@ -81,7 +81,7 @@ services:
 
   # Optional S3-compatible object storage: docker compose --profile s3 up
   grc-minio:
-    image: minio/minio:latest
+    image: minio/minio:RELEASE.2025-10-15T17-29-55Z
     profiles: ["s3"]
     restart: unless-stopped
     command: server /data --console-address ":9001"
